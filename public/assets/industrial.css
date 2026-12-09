@@ -1,0 +1,1063 @@
+/* Industrial presentation. Brand palette: #000000, #C8CCCE, #565F64, #00A19B, #FFFFFF.
+   Intermediate surfaces are mixes of these neutrals. */
+@font-face {
+    font-family: "Barlow Condensed";
+    src: url("/assets/fonts/barlow-condensed-bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+html[data-design="industrial"],
+html[data-design="industrial"][data-theme] {
+    --ink: #fff;
+    --muted: #c8ccce;
+    --silver: #c8ccce;
+    --steel: #565f64;
+    --paper: #000;
+    --surface: color-mix(in srgb, #565f64 23%, #000);
+    --border: color-mix(in srgb, #565f64 62%, #000);
+    --radius: 2px;
+    --display: "Barlow Condensed", "Arial Narrow", Manrope, sans-serif;
+    color-scheme: dark;
+}
+.site-industrial {
+    font-weight: 450;
+}
+.site-industrial ::selection {
+    background: var(--accent);
+    color: #000;
+}
+.site-industrial h1,
+.site-industrial h2,
+.site-industrial .machine-card h3,
+.site-industrial .hero-machine-caption strong {
+    font-family: var(--display);
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    line-height: 1;
+}
+.site-industrial .button {
+    min-height: 52px;
+    padding: 15px 21px;
+    gap: 11px;
+    border-radius: 2px;
+    font-size: 0.875rem;
+    font-weight: 750;
+    transition:
+        background 0.18s,
+        border-color 0.18s,
+        color 0.18s;
+}
+.site-industrial .button:hover {
+    background: #c8ccce;
+    border-color: #c8ccce;
+    transform: none;
+}
+.site-industrial .button:active {
+    transform: translateY(1px);
+}
+.site-industrial .button-outline {
+    background: transparent;
+    border-color: var(--steel);
+    color: #fff;
+}
+.site-industrial .button-outline:hover {
+    background: #c8ccce;
+    border-color: #c8ccce;
+    color: #000;
+}
+.site-industrial .button-small {
+    min-height: 44px;
+    padding: 11px 18px;
+}
+.site-industrial .icon-button {
+    background: var(--surface);
+    border-color: var(--border);
+}
+.site-industrial .icon-button:hover {
+    border-color: var(--accent);
+}
+/* Masthead */
+.site-industrial .site-header {
+    background: #000;
+    border-bottom-color: var(--border);
+}
+.site-industrial .header-inner {
+    height: 80px;
+}
+.site-industrial .brand {
+    gap: 17px;
+}
+.site-industrial .brand-mark {
+    font-size: 41px;
+    font-weight: 800;
+}
+.site-industrial .brand-copy {
+    font-size: 12px;
+    font-weight: 650;
+}
+.site-industrial .brand-copy > span {
+    color: #c8ccce;
+}
+.site-industrial #main-nav {
+    gap: 26px;
+}
+.site-industrial #main-nav > a:not(.button) {
+    font-size: 0.875rem;
+    font-weight: 650;
+}
+.site-industrial #main-nav > a:hover:not(.button) {
+    color: var(--accent);
+}
+.site-industrial #main-nav > a[aria-current="page"]:not(.button)::after {
+    bottom: 1px;
+    height: 2px;
+}
+/* Real equipment photography in a steel frame. The grid is a quiet material detail. */
+.industrial-hero {
+    position: relative;
+    isolation: isolate;
+    border-bottom: 1px solid var(--border);
+    background: #000;
+}
+.industrial-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0 52% 0 0;
+    z-index: -1;
+    opacity: 0.25;
+    background-image:
+        linear-gradient(#565f64 1px, transparent 1px),
+        linear-gradient(90deg, #565f64 1px, transparent 1px);
+    background-size: 78px 78px;
+    mask-image: linear-gradient(90deg, transparent, #000 65%);
+    pointer-events: none;
+}
+.industrial-hero .home-hero {
+    grid-template-columns: 0.94fr 1.06fr;
+    gap: 48px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+.industrial-hero .hero-copy {
+    padding-block: 16px;
+}
+.industrial-hero .eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+    font-size: 0.75rem;
+    font-weight: 650;
+    letter-spacing: 0.1em;
+    color: #c8ccce;
+}
+.industrial-hero .eyebrow::before {
+    content: "";
+    width: 26px;
+    height: 3px;
+    background: var(--accent);
+    flex-shrink: 0;
+}
+.industrial-hero .hero-copy h1 {
+    font-size: clamp(68px, 7.3vw, 100px);
+    max-width: 13ch;
+    line-height: 0.96;
+    margin-bottom: 26px;
+}
+.industrial-hero .hero-copy > p {
+    font-size: 1rem;
+    line-height: 1.8;
+    max-width: 430px;
+    margin-bottom: 29px;
+}
+.industrial-hero .hero-actions {
+    gap: 12px;
+}
+.industrial-hero .hero-machine {
+    position: relative;
+    display: block;
+    padding: 10px;
+    border: 1px solid var(--steel);
+    background: var(--surface);
+    overflow: visible;
+    min-width: 0;
+}
+.industrial-hero .hero-machine::before,
+.industrial-hero .hero-machine::after {
+    content: "";
+    position: absolute;
+    width: 34px;
+    height: 34px;
+    pointer-events: none;
+}
+.industrial-hero .hero-machine::before {
+    top: -1px;
+    left: -1px;
+    border-top: 3px solid var(--accent);
+    border-left: 3px solid var(--accent);
+}
+.industrial-hero .hero-machine::after {
+    right: -1px;
+    bottom: -1px;
+    border-right: 3px solid var(--accent);
+    border-bottom: 3px solid var(--accent);
+}
+.industrial-hero .hero-image-wrap {
+    height: clamp(440px, calc(100svh - 240px), 560px);
+    background: var(--steel);
+}
+.industrial-hero .hero-image-wrap img {
+    filter: grayscale(0.85) contrast(1.08);
+    object-position: center 42%;
+}
+.industrial-hero .hero-machine:hover img {
+    transform: scale(1.02);
+}
+.industrial-hero .hero-machine-caption {
+    position: absolute;
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    background: #000;
+    border-top: 1px solid var(--steel);
+    padding: 18px 20px;
+    gap: 14px;
+}
+.industrial-hero .hero-machine-caption > div > span {
+    font-size: 0.8rem;
+    color: #c8ccce;
+}
+.industrial-hero .hero-machine-caption strong {
+    font-size: 30px;
+    margin-top: 4px;
+}
+.industrial-hero .caption-link {
+    font-size: 0.75rem;
+    color: #fff;
+}
+.industrial-hero .caption-link .icon {
+    color: var(--accent);
+}
+.expertise-band {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+}
+.expertise-band .expertise-strip {
+    border: 0;
+    gap: 0;
+    padding-block: 25px;
+}
+.expertise-band .expertise-strip > div {
+    gap: 17px;
+    padding-left: 28px;
+    border-left: 1px solid var(--border);
+}
+.expertise-band .expertise-strip > div:first-child {
+    padding-left: 0;
+    border-left: 0;
+}
+.expertise-band .expertise-strip .icon {
+    width: 29px;
+    height: 29px;
+    color: var(--accent);
+}
+.expertise-band .expertise-strip span {
+    font-size: 0.8rem;
+    color: #c8ccce;
+}
+.expertise-band .expertise-strip strong {
+    display: block;
+    color: #fff;
+    font-size: 0.875rem;
+}
+/* Catalogue */
+.site-industrial .catalog-section {
+    padding-top: 78px;
+    padding-bottom: 78px;
+}
+.site-industrial .section-heading {
+    max-width: 700px;
+    margin-bottom: 34px;
+}
+.site-industrial .section-heading h2 {
+    font-size: clamp(42px, 4.7vw, 64px);
+    max-width: 22ch;
+    margin-bottom: 20px;
+}
+.site-industrial .section-heading > p {
+    font-size: 1rem;
+    line-height: 1.75;
+    max-width: 600px;
+}
+.site-industrial .featured-grid,
+.site-industrial .catalog-grid {
+    gap: 32px;
+}
+.site-industrial .machine-card {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    border-radius: 2px;
+    overflow: hidden;
+}
+.site-industrial .machine-image {
+    position: relative;
+    border-radius: 0;
+    aspect-ratio: 1.55;
+    background: #565f64;
+}
+.site-industrial .machine-image img {
+    filter: saturate(0.35) contrast(1.04);
+}
+.site-industrial .machine-card:hover .machine-image img {
+    transform: scale(1.025);
+    filter: saturate(0.8) contrast(1.04);
+}
+.site-industrial .machine-card-body {
+    padding: 24px 25px 9px;
+}
+.site-industrial .machine-meta {
+    font-size: 0.8125rem;
+    gap: 12px;
+}
+.site-industrial .availability {
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding-bottom: 3px;
+    color: #fff;
+}
+.site-industrial .availability-sold {
+    color: #c8ccce;
+    border-color: #565f64;
+}
+.site-industrial .availability-reserved {
+    border-color: #c8ccce;
+}
+.site-industrial .machine-card h3 {
+    font-size: 37px;
+    margin: 14px 0 16px;
+}
+.site-industrial .machine-card-body > p {
+    font-size: 0.9375rem;
+    line-height: 1.75;
+    min-height: 3.5em;
+    margin-bottom: 20px;
+}
+.site-industrial .machine-card-bottom {
+    min-height: 63px;
+    border-color: var(--border);
+    padding-top: 7px;
+}
+.site-industrial .machine-card-bottom > span {
+    font-size: 0.8125rem;
+}
+.site-industrial .card-link {
+    font-size: 0.875rem;
+    min-height: 44px;
+}
+.site-industrial .card-link .icon {
+    background: transparent;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    border-radius: 2px;
+    width: 26px;
+    height: 26px;
+    padding: 3px;
+}
+/* Workshop and machine purchase */
+.site-industrial .service-section {
+    position: relative;
+    grid-template-columns: 0.92fr 1.08fr;
+    gap: 56px;
+    padding-top: 42px;
+    padding-bottom: 42px;
+    margin-bottom: 76px;
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+.site-industrial .service-photo {
+    height: 490px;
+    border: 1px solid var(--steel);
+    border-radius: 0;
+}
+.site-industrial .service-photo img {
+    filter: grayscale(1) contrast(1.05);
+}
+.site-industrial .service-copy {
+    padding-right: 24px;
+}
+.site-industrial .service-copy h2 {
+    font-size: clamp(42px, 4.5vw, 62px);
+    max-width: 17ch;
+    margin-bottom: 22px;
+}
+.site-industrial .service-copy > p {
+    font-size: 0.9375rem;
+    line-height: 1.8;
+    max-width: 480px;
+}
+.site-industrial .service-list {
+    gap: 16px;
+    margin-block: 26px;
+}
+.site-industrial .service-list > span {
+    font-size: 0.875rem;
+    gap: 14px;
+}
+.site-industrial .service-list .icon {
+    color: var(--accent);
+}
+.site-industrial .purchase-section {
+    padding-top: 0;
+    padding-bottom: 68px;
+    border: 0;
+    gap: 30px;
+}
+.site-industrial .purchase-symbol {
+    width: 96px;
+    height: 96px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    background: var(--surface);
+    border: 1px solid var(--border);
+}
+.site-industrial .purchase-symbol .icon {
+    width: 46px;
+    height: 46px;
+    color: var(--accent);
+    stroke-width: 1.3;
+}
+.site-industrial .purchase-copy {
+    flex: 1;
+}
+.site-industrial .purchase-section h2 {
+    font-size: 48px;
+    margin-bottom: 12px;
+}
+.site-industrial .purchase-section p {
+    font-size: 0.9375rem;
+    max-width: 540px;
+}
+/* Footer */
+.site-industrial .site-footer {
+    background: var(--surface);
+    border-top: 3px solid var(--accent);
+}
+.site-industrial .footer-main {
+    padding-top: 48px;
+    padding-bottom: 42px;
+    grid-template-columns: 0.85fr 1.45fr 1.1fr;
+}
+.site-industrial .footer-brand .brand-mark {
+    font-size: 46px;
+}
+.site-industrial .footer-main h2 {
+    font-size: 35px;
+    max-width: 18ch;
+    margin-bottom: 20px;
+}
+.site-industrial .text-contact {
+    font-size: 1rem;
+}
+.site-industrial .footer-details {
+    gap: 18px;
+    padding-top: 4px;
+}
+.site-industrial .footer-details > a,
+.site-industrial .footer-details > span {
+    font-size: 0.875rem;
+}
+.site-industrial .footer-details .icon {
+    color: var(--accent);
+}
+.site-industrial .footer-bottom {
+    font-size: 0.8125rem;
+    border-color: var(--border);
+    padding-block: 22px;
+}
+/* The same material system continues on every inner page. */
+.site-industrial .page-intro {
+    padding-top: 34px;
+    padding-bottom: 40px;
+}
+.site-industrial .page-intro h1 {
+    font-size: clamp(50px, 5.7vw, 76px);
+    line-height: 1.02;
+    max-width: 22ch;
+    margin-bottom: 24px;
+}
+.site-industrial .page-intro > p {
+    font-size: 1rem;
+    line-height: 1.8;
+}
+.site-industrial .breadcrumbs {
+    font-size: 0.8125rem;
+    gap: 16px;
+    margin-bottom: 30px;
+}
+.site-industrial .breadcrumbs a {
+    text-decoration-color: var(--steel);
+}
+.site-industrial .catalog-filter {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    padding: 18px;
+}
+.site-industrial .search-field,
+.site-industrial .select-field select {
+    border-color: var(--steel);
+}
+.site-industrial .search-field input {
+    border: 0;
+    margin-top: 0;
+}
+.site-industrial .results-bar {
+    font-size: 0.875rem;
+    margin-block: 26px;
+}
+.site-industrial .catalog-page {
+    padding-bottom: 76px;
+}
+.site-industrial input:not([type="checkbox"]),
+.site-industrial textarea,
+.site-industrial select {
+    background-color: #000;
+    border-color: var(--steel);
+    font-size: 1rem;
+}
+.site-industrial input::placeholder,
+.site-industrial textarea::placeholder {
+    color: #c8ccce;
+    opacity: 0.9;
+}
+.site-industrial label {
+    font-size: 0.875rem;
+}
+.site-industrial label small,
+.site-industrial .form-note {
+    font-size: 0.8125rem;
+}
+.site-industrial .contact-card {
+    background: var(--surface);
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--accent);
+}
+.site-industrial .contact-card h2 {
+    font-size: 38px;
+}
+.site-industrial .contact-card > a {
+    font-size: 0.875rem;
+    overflow-wrap: anywhere;
+}
+.site-industrial .contact-card .icon {
+    color: var(--accent);
+}
+.site-industrial .contact-note {
+    border-color: var(--border);
+}
+.site-industrial .contact-form {
+    padding-top: 0;
+}
+.site-industrial .contact-layout {
+    gap: 56px;
+    padding-bottom: 76px;
+}
+.site-industrial .checkbox-label {
+    font-size: 0.875rem;
+}
+.site-industrial .request-context {
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+}
+.site-industrial .request-context strong {
+    font-family: var(--display);
+    font-size: 31px;
+    letter-spacing: 0;
+}
+.site-industrial .request-context span,
+.site-industrial .request-context small {
+    font-size: 0.8125rem;
+}
+.site-industrial .product-page {
+    padding-top: 30px;
+}
+.site-industrial .product-intro {
+    gap: 48px;
+}
+.site-industrial .product-cover {
+    border: 1px solid var(--steel);
+    padding: 8px;
+    background: var(--surface);
+}
+.site-industrial .enlarge-label {
+    background: #000;
+    color: #fff;
+    border: 1px solid var(--steel);
+    font-size: 0.8125rem;
+}
+.site-industrial .enlarge-label .icon {
+    color: var(--accent);
+}
+.site-industrial .product-thumbnails {
+    scrollbar-width: thin;
+    scrollbar-color: #565f64 #000;
+}
+.site-industrial .product-thumbnails button {
+    border-color: var(--border);
+}
+.site-industrial .product-thumbnails button:hover {
+    border-color: var(--accent);
+}
+.site-industrial .product-category {
+    font-size: 0.8125rem;
+}
+.site-industrial .product-summary h1 {
+    font-size: clamp(48px, 5vw, 68px);
+    margin-bottom: 22px;
+}
+.site-industrial .product-lead {
+    line-height: 1.8;
+}
+.site-industrial .product-facts {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 22px;
+    gap: 20px 24px;
+}
+.site-industrial .product-facts dt {
+    font-size: 0.8125rem;
+}
+.site-industrial .product-facts dd {
+    font-size: 0.9375rem;
+    line-height: 1.65;
+}
+.site-industrial .product-inquiry {
+    border-color: var(--border);
+}
+.site-industrial .product-inquiry > strong {
+    font-family: var(--display);
+    font-size: 33px;
+}
+.site-industrial .product-inquiry > p {
+    font-size: 0.875rem;
+    line-height: 1.8;
+}
+.site-industrial .product-phone {
+    font-size: 0.9375rem;
+}
+.site-industrial .product-phone .icon {
+    color: var(--accent);
+}
+.site-industrial .product-details {
+    border-color: var(--border);
+    margin-top: 50px;
+    padding-top: 35px;
+}
+.site-industrial .product-details h2 {
+    font-size: 38px;
+}
+.site-industrial .spec-grid {
+    gap: 14px;
+}
+.site-industrial .spec-grid > div {
+    border: 1px solid var(--border);
+    padding: 18px;
+}
+.site-industrial .spec-grid dt {
+    font-size: 0.8125rem;
+}
+.site-industrial .spec-grid dd {
+    font-size: 0.9375rem;
+}
+.site-industrial .content-page {
+    padding-bottom: 76px;
+    gap: 48px;
+}
+.site-industrial .content-page > img {
+    border: 1px solid var(--steel);
+    padding: 8px;
+    background: var(--surface);
+}
+.site-industrial .prose p {
+    font-size: 1rem;
+    line-height: 1.9;
+}
+.site-industrial .confirmation h1 {
+    font-size: clamp(48px, 5vw, 68px);
+}
+.site-industrial .gallery-dialog {
+    background: #000;
+    border-color: var(--steel);
+    padding: 18px;
+}
+.site-industrial .gallery-top {
+    font-size: 0.875rem;
+}
+.site-industrial .gallery-dialog > img {
+    background: var(--surface);
+}
+.site-industrial .gallery-controls .button {
+    font-size: 0.8125rem;
+}
+@media (max-width: 1100px) {
+    .site-industrial #main-nav {
+        gap: 19px;
+    }
+    .industrial-hero .home-hero {
+        gap: 30px;
+        grid-template-columns: 1fr 1fr;
+    }
+    .industrial-hero .hero-copy h1 {
+        font-size: clamp(66px, 7.5vw, 85px);
+    }
+    .industrial-hero .hero-actions {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .industrial-hero .hero-actions .button {
+        min-width: 215px;
+    }
+    .industrial-hero .hero-image-wrap {
+        height: 490px;
+    }
+    .industrial-hero .hero-machine-caption {
+        padding: 17px;
+    }
+    .industrial-hero .caption-link {
+        display: none;
+    }
+    .site-industrial .service-section {
+        gap: 36px;
+    }
+    .site-industrial .service-copy {
+        padding-right: 0;
+    }
+    .site-industrial .footer-main {
+        grid-template-columns: 0.7fr 1.2fr 1.25fr;
+        gap: 26px;
+    }
+}
+@media (max-width: 767px) {
+    .site-industrial .header-inner {
+        height: 72px;
+    }
+    .site-industrial .brand-mark {
+        font-size: 35px;
+    }
+    .site-industrial .brand-copy {
+        font-size: 11px;
+    }
+    .site-industrial #main-nav {
+        background: #000;
+        border-color: var(--steel);
+        gap: 8px;
+    }
+    .site-industrial #main-nav > a:not(.button) {
+        font-size: 1rem;
+    }
+    .industrial-hero::before {
+        inset: 0;
+        opacity: 0.15;
+        mask-image: none;
+    }
+    .industrial-hero .home-hero {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+        padding-top: 34px;
+        padding-bottom: 28px;
+    }
+    .industrial-hero .hero-copy {
+        padding-block: 0;
+    }
+    .industrial-hero .eyebrow {
+        font-size: 0.6875rem;
+        letter-spacing: 0.07em;
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+    .industrial-hero .eyebrow::before {
+        width: 18px;
+    }
+    .industrial-hero .hero-copy h1 {
+        font-size: clamp(58px, 13vw, 76px);
+        max-width: 13ch;
+        line-height: 0.98;
+        margin-bottom: 22px;
+    }
+    .industrial-hero .hero-copy > p {
+        font-size: 0.9375rem;
+        max-width: 460px;
+        line-height: 1.8;
+        margin-bottom: 26px;
+    }
+    .industrial-hero .hero-actions {
+        flex-direction: row;
+        align-items: stretch;
+        gap: 10px;
+    }
+    .industrial-hero .hero-actions .button {
+        min-width: 0;
+        font-size: 0.8125rem;
+        padding: 14px 15px;
+    }
+    .industrial-hero .hero-machine {
+        padding: 7px;
+    }
+    .industrial-hero .hero-image-wrap {
+        height: 390px;
+    }
+    .industrial-hero .hero-machine-caption {
+        bottom: 7px;
+        left: 7px;
+        right: 7px;
+        padding: 15px 16px;
+    }
+    .industrial-hero .hero-machine-caption strong {
+        font-size: 29px;
+    }
+    .industrial-hero .hero-machine-caption > div > span {
+        font-size: 0.75rem;
+    }
+    .expertise-band .expertise-strip {
+        margin-inline: 0;
+        padding: 23px 20px;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .expertise-band .expertise-strip > div {
+        padding-left: 0;
+        border-left: 0;
+        gap: 16px;
+    }
+    .expertise-band .expertise-strip .icon {
+        width: 26px;
+        height: 26px;
+    }
+    .expertise-band .expertise-strip span {
+        font-size: 0.8125rem;
+    }
+    .expertise-band .expertise-strip strong {
+        display: block;
+        margin-left: 0;
+        font-size: 0.875rem;
+    }
+    .site-industrial .catalog-section {
+        padding-top: 48px;
+        padding-bottom: 48px;
+    }
+    .site-industrial .section-heading h2 {
+        font-size: 43px;
+        max-width: 20ch;
+        margin-bottom: 20px;
+    }
+    .site-industrial .section-heading > p {
+        font-size: 0.9375rem;
+    }
+    .site-industrial .featured-grid,
+    .site-industrial .catalog-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+    }
+    .site-industrial .machine-card-body {
+        padding: 20px 18px 6px;
+    }
+    .site-industrial .machine-card h3 {
+        font-size: 35px;
+    }
+    .site-industrial .machine-card-body > p {
+        min-height: 0;
+        font-size: 0.9375rem;
+    }
+    .site-industrial .machine-card-bottom {
+        gap: 16px;
+    }
+    .site-industrial .machine-card-bottom > span {
+        font-size: 0.75rem;
+    }
+    .site-industrial .service-section {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+        padding-top: 26px;
+        padding-bottom: 32px;
+        margin-bottom: 44px;
+    }
+    .site-industrial .service-photo {
+        height: 340px;
+    }
+    .site-industrial .service-copy h2 {
+        font-size: 45px;
+        max-width: 18ch;
+    }
+    .site-industrial .service-copy > p {
+        font-size: 0.9375rem;
+    }
+    .site-industrial .purchase-section {
+        display: grid;
+        grid-template-columns: 64px minmax(0, 1fr);
+        gap: 20px 16px;
+        padding-bottom: 44px;
+    }
+    .site-industrial .purchase-symbol {
+        width: 64px;
+        height: 64px;
+    }
+    .site-industrial .purchase-symbol .icon {
+        width: 34px;
+        height: 34px;
+    }
+    .site-industrial .purchase-section h2 {
+        font-size: 40px;
+    }
+    .site-industrial .purchase-section p {
+        margin-bottom: 0;
+        font-size: 0.9375rem;
+    }
+    .site-industrial .purchase-section > .button {
+        grid-column: 1/-1;
+        justify-self: start;
+    }
+    .site-industrial .footer-main {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding-top: 34px;
+        padding-bottom: 32px;
+    }
+    .site-industrial .footer-main h2 {
+        font-size: 37px;
+        max-width: 19ch;
+    }
+    .site-industrial .footer-details > a,
+    .site-industrial .footer-details > span {
+        font-size: 0.9375rem;
+    }
+    .site-industrial .footer-bottom {
+        gap: 16px;
+        line-height: 1.8;
+    }
+    .site-industrial .page-intro {
+        padding-top: 25px;
+        padding-bottom: 30px;
+    }
+    .site-industrial .breadcrumbs {
+        font-size: 0.75rem;
+        gap: 12px;
+        margin-bottom: 26px;
+    }
+    .site-industrial .page-intro h1 {
+        font-size: 49px;
+    }
+    .site-industrial .page-intro > p {
+        font-size: 0.9375rem;
+    }
+    .site-industrial .catalog-filter {
+        padding: 14px;
+    }
+    .site-industrial .results-bar {
+        font-size: 0.8125rem;
+    }
+    .site-industrial .catalog-page {
+        padding-bottom: 48px;
+    }
+    .site-industrial .contact-layout {
+        gap: 32px;
+        padding-bottom: 48px;
+    }
+    .site-industrial .contact-card {
+        padding: 24px 22px;
+    }
+    .site-industrial .contact-card h2 {
+        font-size: 36px;
+    }
+    .site-industrial .contact-card > a {
+        font-size: 0.9375rem;
+    }
+    .site-industrial .product-intro {
+        gap: 28px;
+    }
+    .site-industrial .product-summary h1 {
+        font-size: 49px;
+    }
+    .site-industrial .product-facts {
+        padding: 18px;
+        gap: 18px;
+    }
+    .site-industrial .product-details h2 {
+        font-size: 37px;
+    }
+    .site-industrial .spec-grid > div {
+        padding: 15px;
+    }
+    .site-industrial .content-page {
+        gap: 30px;
+        padding-bottom: 48px;
+    }
+    .site-industrial .gallery-dialog {
+        padding: 12px;
+    }
+    .site-industrial .gallery-top {
+        font-size: 0.8125rem;
+    }
+    .site-industrial .gallery-controls .button {
+        font-size: 0.75rem;
+        padding-inline: 12px;
+    }
+}
+@media (max-width: 360px) {
+    .industrial-hero .hero-copy h1 {
+        font-size: 58px;
+    }
+    .industrial-hero .eyebrow {
+        font-size: 0.625rem;
+    }
+    .industrial-hero .hero-actions {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .industrial-hero .hero-actions .button {
+        min-width: 210px;
+    }
+    .industrial-hero .hero-image-wrap {
+        height: 330px;
+    }
+    .site-industrial .section-heading h2 {
+        font-size: 38px;
+    }
+    .site-industrial .machine-meta {
+        font-size: 0.75rem;
+    }
+    .site-industrial .machine-card h3 {
+        font-size: 32px;
+    }
+    .site-industrial .page-intro h1 {
+        font-size: 43px;
+    }
+    .site-industrial .product-summary h1 {
+        font-size: 45px;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .site-industrial .button:active,
+    .site-industrial .machine-card:hover .machine-image img,
+    .industrial-hero .hero-machine:hover img {
+        transform: none;
+    }
+}
+@media print {
+    html[data-design="industrial"] {
+        --ink: #000;
+        --paper: #fff;
+        --muted: #565f64;
+        --surface: #fff;
+        --border: #c8ccce;
+    }
+    .site-industrial {
+        background: #fff;
+        color: #000;
+    }
+    .industrial-hero::before {
+        display: none;
+    }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "mlt/catalog-cms",
+  "description": "Small server-rendered catalogue CMS for MLT Maschinenhandel",
+  "type": "project",
+  "require": { "php": ">=8.2", "ext-pdo": "*", "ext-pdo_sqlite": "*", "ext-gd": "*", "ext-fileinfo": "*", "ext-mbstring": "*", "ext-zip": "*" },
+  "autoload": { "psr-4": { "Mlt\\": "app/" } },
+  "scripts": { "test": "php tests/run.php" }
+}

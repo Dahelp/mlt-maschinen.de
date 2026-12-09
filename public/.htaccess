@@ -1,0 +1,11 @@
+Options -Indexes -MultiViews
+DirectoryIndex index.php
+RewriteEngine On
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://mlt-maschinen.de%{REQUEST_URI} [R=301,L]
+RewriteCond %{HTTP_HOST} !^mlt-maschinen\.de$ [NC]
+RewriteRule ^ https://mlt-maschinen.de%{REQUEST_URI} [R=301,L]
+RewriteRule ^previous(?:/|$) - [L]
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^assets/ - [L]
+RewriteRule ^ index.php [QSA,L]
