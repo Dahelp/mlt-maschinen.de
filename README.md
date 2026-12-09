@@ -1,5 +1,7 @@
 # MLT Studio · локальный каталог
 
+**Опубликовано:** [mlt-maschinen.de](https://mlt-maschinen.de/) · [управление](https://mlt-maschinen.de/admin) · [архив старого сайта](https://mlt-maschinen.de/previous/) (noindex). Коммиты в `main` проходят проверки и автоматически публикуются через GitHub Actions. Данные CMS сохраняются между выпусками.
+
 Размещение и автодеплой: [docs/PRODUCTION.md](docs/PRODUCTION.md). Контакт сайта — info@mlt-lifestyle.com. Боевая конфигурация и база хранятся приватно на сервере и исключены из Git; локальный запуск ниже сохраняется отдельно.
 
 Новая самостоятельная CMS для небольшого каталога оборудования MLT Maschinenhandel. PHP 8.2+, SQLite, серверный HTML, CSS и небольшой JavaScript. Composer, Node.js и сборка для запуска не нужны. Старый Joomla-проект не используется и не изменён.

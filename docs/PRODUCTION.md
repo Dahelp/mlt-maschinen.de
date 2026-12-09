@@ -18,6 +18,10 @@ No automatic deletion of past releases/backups is performed. Review disk usage a
 
 ## Mail and data
 
+The workflow normalizes Windows line endings and verifies the key matches the dedicated deployment identity before connecting. A repeat run for the already active, healthy commit succeeds without overwriting runtime data.
+
+The local mail transport on this ALL-INKL account was verified from the HTTPS application. The SSH jail does not provide the same mail execution environment; use the owner's Security page to run the mail check. Do not treat a CLI mail failure as proof that web notifications fail. The recipient still needs to confirm inbox delivery.
+
 Website contact: info@mlt-lifestyle.com. Production notifications use the host's local mail transport with this sender and recipient; the visitor address is a validated Reply-To. Every enquiry is saved in SQLite first. Mail failure is shown in the CMS and never removes the enquiry. `php cli.php mail:retry` retries failed notifications (maximum five attempts). A successful local mail submission means the hosting mail server accepted the message, not proof it reached an external inbox. Real delivery must be checked separately.
 
 The previous website is a static archive of its public pages/assets. Forms and PHP execution are disabled, robots indexing is disallowed. Its original Joomla files and SQL dump remain in a private server backup for restoration. The archive is separate from application code, so future commits cannot overwrite it.
