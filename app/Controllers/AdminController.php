@@ -564,6 +564,13 @@ final class AdminController
         $errors = [];
         if ($method === "POST") {
             try {
+                if (text_input("action", 30) === "mail_test") {
+                    if (!Security::throttle("mail-test:" . Auth::requireUser(true)["id"], 1, 60)) throw new HttpException(429, "Повторная проверка почты доступна через минуту.");
+                    $sent = (new \Mlt\Services\NotificationService())->sendTest();
+                    Security::audit($sent ? "mail.test_submitted" : "mail.test_failed");
+                    flash($sent ? "Тестовое письмо передано почтовому серверу. Проверьте info@mlt-lifestyle.com." : "Почтовый сервер не принял тестовое письмо. Обращения по-прежнему доступны во входящих CMS.", $sent ? "success" : "error");
+                    redirect("/admin/security");
+                }
                 if (text_input("action", 30) === "toggle_user") {
                     $id = (int) ($_POST["user_id"] ?? 0);
                     $editor = Database::one("SELECT id,active FROM users WHERE id=? AND role='editor'", [

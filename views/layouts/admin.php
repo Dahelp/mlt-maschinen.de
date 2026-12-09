@@ -63,7 +63,7 @@
                     <?=icon('menu-2')?>
                 </button>
                 <span>MLT / <?=e($title)?></span>
-                <div class="topbar-context"><?=icon('lock')?>Локальная среда</div>
+                <div class="topbar-context"><?=icon('lock')?><?=\Mlt\Config::local()?'Локальная среда':'Боевой сайт · HTTPS'?></div>
             </header>
             <main id="admin-main" class="admin-main">
                 <?php if($notice):?>

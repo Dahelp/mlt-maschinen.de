@@ -6,6 +6,20 @@ use Mlt\{Config, Database};
 /** Local inbox is authoritative; mail notification failure never loses an enquiry. */
 final class NotificationService
 {
+    public function sendTest(?callable $transport = null): bool
+    {
+        if (Config::get('contact_delivery', 'inbox') !== 'mail') return false;
+        $from = (string)Config::get('mail_from', '');
+        $to = (string)Config::get('mail_to', $from);
+        foreach ([$from, $to] as $address) if (!filter_var($address, FILTER_VALIDATE_EMAIL) || preg_match('/[\r\n]/', $address)) return false;
+        $subject = '=?UTF-8?B?' . base64_encode('Проверка сайта mlt-maschinen.de') . '?=';
+        $body = "Тестовое уведомление после публикации нового сайта https://mlt-maschinen.de/.\nЭто согласованная проверка почтового транспорта, не заявка покупателя.\n";
+        $headers = ['From' => 'MLT Maschinenhandel <' . $from . '>', 'MIME-Version' => '1.0', 'Content-Type' => 'text/plain; charset=UTF-8', 'Content-Transfer-Encoding' => 'base64'];
+        try {
+            $send = $transport ?? static fn($recipient, $title, $content, $fields, $sender) => mail($recipient, $title, $content, $fields, '-f' . $sender);
+            return (bool)$send($to, $subject, chunk_split(base64_encode($body)), $headers, $from);
+        } catch (\Throwable $error) { return false; }
+    }
     public function deliver(int $id, ?callable $transport = null): bool
     {
         if (Config::get('contact_delivery', 'inbox') !== 'mail') return false;

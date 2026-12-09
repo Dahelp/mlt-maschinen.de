@@ -66,7 +66,7 @@
         </section>
         <section class="panel">
             <h2>Доставка запросов</h2>
-            <p>Обращения сохраняются в локальной CMS. Отправка писем наружу отключена.</p>
+            <p><?=\Mlt\Config::get('contact_delivery','inbox')==='mail'?'Обращения сохраняются в CMS; уведомления передаются почтовому серверу для info@mlt-lifestyle.com.':'Обращения сохраняются в CMS. Отправка писем наружу отключена.'?></p>
             <a href="/admin/inquiries" class="muted-link">Открыть входящие</a>
         </section>
     </aside>

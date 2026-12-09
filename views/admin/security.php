@@ -94,10 +94,19 @@
         </div>
         <div>
             <?=icon('lock')?>
-            <strong>Локальный режим</strong>
-            <p>Доступ только с этого компьютера. Индексация и внешние сервисы отключены.</p>
+            <strong><?=\Mlt\Config::local()?'Локальный режим':'Боевой режим'?></strong>
+            <p><?=\Mlt\Config::local()?'Доступ только с этого компьютера. Индексация и внешние сервисы отключены.':'Доступ по HTTPS. Конфигурация, база, сессии и резервные копии хранятся вне публичной папки.'?></p>
         </div>
     </div>
+</section>
+<section class="panel">
+    <h2>Проверка почты</h2>
+    <p>Тестовое письмо на info@mlt-lifestyle.com. Обращения клиентов всегда сохраняются в CMS независимо от почтовой доставки.</p>
+    <form method="post">
+        <?=csrf()?>
+        <input type="hidden" name="action" value="mail_test" />
+        <button class="button" type="submit"><?=icon('mail')?>Отправить тестовое письмо</button>
+    </form>
 </section>
 <section class="panel">
     <h2>Журнал действий</h2>

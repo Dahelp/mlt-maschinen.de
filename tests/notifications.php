@@ -20,6 +20,7 @@ try{
     $assert(!$service->deliver($id,$fake)&&$calls===0,'Submitted notification is not sent twice');
     Database::execute("INSERT INTO inquiries(name,email,phone,message,created_at) VALUES (?,?,?,?,?)",['Client',"bad@example.test\r\nBcc: other@example.test",'','A machine enquiry',date('c')]);
     $assert(!$service->deliver(Database::id(),$fake)&&$calls===0,'Header injection is rejected');
+    $assert($service->sendTest(static function($to,$subject,$body)use($assert){$assert(str_contains(base64_decode(explode('?', $subject)[3]),'Проверка сайта'),'Owner test has the agreed subject');return true;}),'Owner mail check can use a fake transport');
 }finally{
     $connection=new ReflectionProperty(Database::class,'connection');$connection->setValue(null,null);$db=null;
     foreach(glob($path.'/*')?:[] as $file)if(is_file($file))unlink($file);
