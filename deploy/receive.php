@@ -28,6 +28,12 @@ $run=static function(array $args):string{
     return $stdout;
 };
 try{
+    if(is_dir($release)&&$old===$release&&trim((string)@file_get_contents($release.'/RELEASE'))===$sha){
+        $context=stream_context_create(['http'=>['timeout'=>15],'ssl'=>['verify_peer'=>true,'verify_peer_name'=>true]]);
+        $health=json_decode((string)file_get_contents('https://mlt-maschinen.de/healthz?release='.$sha,false,$context),true);
+        if(($health['status']??null)==='ok'&&($health['release']??null)===$sha){echo "Release already active and healthy: ".$sha."\n";return;}
+        throw new RuntimeException('Existing release is not healthy');
+    }
     if(is_dir($release))throw new RuntimeException('Release already exists; use a new commit');
     $files=explode("\n",trim($run(['tar','-tzf',$archive])));
     $allowed=['app','views','public','database','seed','licenses','cli.php','config.example.php','README.md'];
