@@ -73,11 +73,15 @@
             />
         </div>
         <div class="service-copy">
-            <h2 id="home-service-title"><?= str_replace('Präzisionsschleifmaschinen','Präzisions&shy;schleif&shy;maschinen',e($servicePage['title'])) ?></h2>
-            <?php if($servicePage['subtitle']): ?>
-            <p><?= e($servicePage['subtitle']) ?></p>
-            <?php endif; ?>
-            <?= blocks($servicePage['body']) ?>
+            <h2 id="home-service-title">
+                Schleifmaschinen.
+                <br />
+                Service und Fertigung.
+            </h2>
+            <p>
+                Wir überholen und modernisieren Schleifmaschinen und fertigen neue Hochpräzisionsmaschinen.
+                Konstruktion und Produktion erfolgen bei uns vor Ort.
+            </p>
             <a class="button" href="/service">Unser Service</a>
         </div>
     </section>

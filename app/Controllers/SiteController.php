@@ -15,7 +15,7 @@ final class SiteController
             "description" => setting("home_description"),
             "machines" => Repository::featuredMachines((int) setting("home_product_limit", "3")),
             "servicePage" => Database::one(
-                "SELECT p.*,m.alt AS image_alt,m.width AS image_width,m.height AS image_height FROM pages p LEFT JOIN media m ON m.id=p.image_id WHERE p.slug=? AND p.status='published'",
+                "SELECT p.image_id,m.alt AS image_alt,m.width AS image_width,m.height AS image_height FROM pages p LEFT JOIN media m ON m.id=p.image_id WHERE p.slug=? AND p.status='published'",
                 ["service"],
             ),
             "video" =>
