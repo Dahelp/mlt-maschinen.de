@@ -11,7 +11,7 @@
 <section class="shell content-page <?=$page['image_id']?'with-image':''?>">
     <div class="prose">
         <?=blocks($page['body'])?><?php if(!in_array($page['slug'],['impressum','datenschutz'],true)):?>
-        <a href="/kontakt" class="button"><?=icon('mail')?>Kontakt aufnehmen</a>
+        <a href="/kontakt" class="button"><?=icon('mail')?><?=$page['slug']==='fachhaendler'?'Kontakt':'Kontakt aufnehmen'?></a>
         <?php endif?>
     </div>
     <?php if($page['image_id']):?>

@@ -24,7 +24,7 @@
             <?= icon('building-factory-2') ?>
             <span>
                 <strong>Maschinenhandel</strong>
-                Gebrauchte Technik für die Lebensmittelproduktion
+                Gebrauchte Technik für Industrie und Gewerbe
             </span>
         </div>
         <div>
@@ -47,7 +47,7 @@
     <div class="section-heading">
         <h2>Bereit für Ihren nächsten Einsatz.</h2>
         <p>
-            Ausgewählte Lebensmittelmaschinen aus unserem Sortiment.
+            Ausgewählte Gebrauchtmaschinen aus unserem Sortiment.
             <br />
             Mit den Details, die für Ihre Entscheidung zählen.
         </p>

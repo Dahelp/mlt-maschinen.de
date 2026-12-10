@@ -577,6 +577,8 @@ html[data-design="silver"][data-theme] {
   }
 }
 .site-silver .page-intro {
+  overflow-wrap: anywhere;
+  hyphens: auto;
   padding-top: 30px;
   padding-bottom: 35px;
 }

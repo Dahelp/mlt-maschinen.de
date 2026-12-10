@@ -35,7 +35,7 @@ $canonical=\Mlt\Config::base().($path==='/'?'/':rtrim($path,'/'));
                     <span class="brand-copy">
                         Maschinenhandel
                         <br />
-                        <span>Lebensmitteltechnik</span>
+                        <span>Präzision im Detail</span>
                     </span>
                 </a>
                 <button
@@ -51,8 +51,7 @@ $canonical=\Mlt\Config::base().($path==='/'?'/':rtrim($path,'/'));
                 <nav id="main-nav" aria-label="Hauptnavigation">
                     <a href="/maschinen" <?=($path==='/maschinen'||str_starts_with($path,'/maschinen/'))?' aria-current="page"':''?>>Maschinen</a>
                     <a href="/service" <?=$path==='/service'?' aria-current="page"':''?>>Service</a>
-                    <a href="/maschinenankauf" <?=$path==='/maschinenankauf'?' aria-current="page"':''?>>Maschinenankauf</a>
-                    <a href="/unternehmen" <?=$path==='/unternehmen'?' aria-current="page"':''?>>Unternehmen</a>
+                    <a href="/fachhaendler" <?=$path==='/fachhaendler'?' aria-current="page"':''?>>Fachhändler</a>
                     <a class="button button-small" href="/kontakt">Kontakt</a>
                 </nav>
             </div>
@@ -68,7 +67,7 @@ $canonical=\Mlt\Config::base().($path==='/'?'/':rtrim($path,'/'));
                     <span class="brand-copy">
                         Maschinenhandel
                         <br />
-                        <span>Lebensmitteltechnik</span>
+                        <span>Präzision im Detail</span>
                     </span>
                 </a>
                 <div class="footer-company">

@@ -1115,15 +1115,44 @@
             "width": 1062,
             "height": 800,
             "bytes": 84138
+        },
+        {
+            "id": 81,
+            "filename": "9124239ae542bf24162249a5caec8c33.webp",
+            "original_name": "photo_2026-12-10_19-55-57.jpg",
+            "alt": "Wartung elektrischer Anlagen in der Werkstatt",
+            "width": 1248,
+            "height": 831,
+            "bytes": 167154
+        },
+        {
+            "id": 82,
+            "filename": "a477ae08bce09d7d78f724fd34e4516f.webp",
+            "original_name": "photo_2026-12-10_19-59-44.jpg",
+            "alt": "Werkzeugmaschinen, Versandvorbereitung und Logistik in einer Industriehalle",
+            "width": 1280,
+            "height": 720,
+            "bytes": 150966
         }
     ],
     "pages": [
         {
             "slug": "service",
-            "title": "Technik verstehen. Maschinen erhalten.",
-            "subtitle": "Reparatur, Überholung und Ersatzteile für Lebensmittel- und Verpackungsmaschinen.",
-            "body": "Wir bieten umfangreiche Leistungen durch unsere Monteure in eigener Werkstatt an. Dazu gehören die Reparatur und Überholung von Verpackungsmaschinen und Stephan-Universalmaschinen.\n\nWir rüsten Maschinen auf andere Formate um und unterstützen Sie mit Ersatzteilen. Auch Reparaturen an Maschinen, die in Ihrer Produktion im Einsatz sind, können wir nach Absprache durchführen.\n\nBeschreiben Sie uns Ihre Maschine, die gewünschte Leistung und den aktuellen Zustand. Gemeinsam klären wir den passenden Umfang.",
-            "image_id": 77
+            "title": "Generalüberholung, Modernisierung und Fertigung von Präzisionsschleifmaschinen.",
+            "subtitle": "",
+            "body": "Wir übernehmen den kompletten Ablauf rund um die Instandsetzung und gründliche Modernisierung von Schleifmaschinen und bringen sie wieder auf die Genauigkeit moderner Industriestandards.\n\nMit unserem eigenen Konstruktionsbüro und unserer Fertigung vor Ort entwickeln und bauen wir neue Hochpräzisionsmaschinen: Gewindeschleifmaschinen, Profilschleifmaschinen sowie spezielle Anlagen zum Schleifen von Turbinenschaufeln für Flugzeugtriebwerke.",
+            "image_id": 81,
+            "seo_title": "Präzisionsschleifmaschinen: Service und Fertigung | MLT",
+            "seo_description": "Generalüberholung, Modernisierung und Fertigung von Präzisionsschleifmaschinen."
+        },
+        {
+            "slug": "fachhaendler",
+            "title": "Fachhändler",
+            "subtitle": "Internationaler Handel und Lieferung von Werkzeugmaschinen",
+            "body": "Unser erfahrenes Team und unser gewachsenes Know-how machen uns zu einem starken Partner für Werkzeugmaschinen in Deutschland — mit zuverlässigen Lieferungen in viele weitere Länder. Wir wählen passende Maschinen für Ihre Anforderungen aus, begleiten den gesamten Ablauf und sorgen für eine reibungslose Logistik.",
+            "image_id": 82,
+            "seo_title": "Fachhändler für Werkzeugmaschinen | MLT",
+            "seo_description": "Internationaler Handel und Lieferung von Werkzeugmaschinen"
         },
         {
             "slug": "unternehmen",
@@ -1161,7 +1190,7 @@
         "mobile": "+49 (0)172 791 10 08",
         "address": "Bauernweg 17, 01109 Dresden",
         "hero_title": "Gute Technik. Neue Möglichkeiten.",
-        "hero_description": "Gebrauchte Lebensmittelmaschinen. Persönlich beraten, sorgfältig ausgewählt.",
+        "hero_description": "Gebrauchte Maschinen und Anlagen. Persönlich beraten, sorgfältig ausgewählt.",
         "home_title": "Gebrauchte Lebensmittelmaschinen und Verpackungstechnik",
         "home_description": "MLT Maschinenhandel in Dresden. Gebrauchte Maschinen für Milch, Lebensmittel und Verpackung, mit Beratung, Überholung und Service.",
         "accent_color": "#00a19b",
@@ -1172,7 +1201,7 @@
         "hero_image_alt": "Illustrative Lebensmittel-Produktionslinie aus Edelstahl",
         "home_product_limit": "3",
         "home_video_id": "1",
-        "show_home_video": "1",
+        "show_home_video": "0",
         "home_settings_version": "1"
     },
     "videos": [
