@@ -381,6 +381,7 @@ html[data-design="silver"] {
   hyphens: auto;
 }
 .site-silver .service-copy h2 {
+  hyphens: manual;
   font-size: clamp(31px, 3vw, 44px);
   line-height: 1.15;
   margin: 0 0 20px;
