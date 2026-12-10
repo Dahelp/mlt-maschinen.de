@@ -3,7 +3,7 @@
         <a href="/">Startseite</a>
         <span><?=e($page['title'])?></span>
     </nav>
-    <h1><?=e($page['title'])?></h1>
+    <h1><?=str_replace('Präzisionsschleifmaschinen','Präzisions&shy;schleif&shy;maschinen',e($page['title']))?></h1>
     <?php if($page['subtitle']):?>
     <p><?=e($page['subtitle'])?></p>
     <?php endif?>
