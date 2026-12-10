@@ -50,7 +50,6 @@
         <?=icon('search')?>
         <h2>Keine passende Maschine gefunden?</h2>
         <p>Ändern Sie Ihre Auswahl oder sprechen Sie uns direkt an.</p>
-        <a class="button" href="/kontakt">Kontakt aufnehmen</a>
     </div>
     <?php endif?>
 </section>
