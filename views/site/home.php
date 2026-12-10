@@ -60,43 +60,32 @@
     <div class="featured-grid"><?php foreach($machines as $machine): require ROOT_PATH.'/views/site/machine-card.php'; endforeach; ?></div>
     <a class="text-link catalogue-all" href="/maschinen">Alle Maschinen ansehen</a>
 </section>
+<?php if($servicePage): ?>
 <div class="service-band">
-    <section class="service-section shell">
+    <section class="service-section shell" aria-labelledby="home-service-title">
         <div class="service-photo">
             <img
-                src="<?= media_url((int)setting('workshop_media')) ?>"
-                alt="Arbeiten an der Steuerung einer Lebensmittelmaschine"
-                width="900"
-                height="600"
+                src="<?= media_url($servicePage['image_id']) ?>"
+                alt="<?= e($servicePage['image_alt']??'') ?>"
+                width="<?= (int)($servicePage['image_width']??900) ?>"
+                height="<?= (int)($servicePage['image_height']??600) ?>"
                 loading="lazy"
             />
         </div>
         <div class="service-copy">
-            <h2>
-                Technik erhalten.
-                <br />
-                Möglichkeiten schaffen.
-            </h2>
-            <p>
-                Wir reparieren, überholen und passen Lebensmittel- und Verpackungsmaschinen an. Mit
-                technischem Verständnis und einem klaren Blick auf Ihren Einsatz.
-            </p>
+            <h2 id="home-service-title"><?= str_replace('Präzisionsschleifmaschinen','Präzisions&shy;schleif&shy;maschinen',e($servicePage['title'])) ?></h2>
+            <?php if($servicePage['subtitle']): ?>
+            <p><?= e($servicePage['subtitle']) ?></p>
+            <?php endif; ?>
+            <?= blocks($servicePage['body']) ?>
             <a class="button" href="/service">Unser Service</a>
         </div>
     </section>
 </div>
+<?php endif; ?>
 <?php if($video): ?>
 <section class="home-video-section shell">
     <h2>Technik in Bewegung.</h2>
     <?php require ROOT_PATH.'/views/site/video.php'; ?>
 </section>
 <?php endif; ?>
-<section class="contact-band">
-    <div class="contact-band-inner shell">
-        <div>
-            <h2>Sprechen wir über Ihre Maschine.</h2>
-            <p>Ob Kauf, Verkauf oder Service: Wir sind persönlich für Sie da.</p>
-        </div>
-        <a class="button" href="/kontakt">Kontakt</a>
-    </div>
-</section>

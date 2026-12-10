@@ -20,7 +20,7 @@ $canonical=\Mlt\Config::base().($path==='/'?'/':rtrim($path,'/'));
         <link rel="preload" href="/assets/fonts/manrope.ttf" as="font" type="font/ttf" crossorigin />
         <link rel="stylesheet" href="/assets/site.css" />
         <link rel="stylesheet" href="/theme.css" />
-        <link rel="stylesheet" href="/assets/silver.css" />
+        <link rel="stylesheet" href="/assets/silver.css?v=<?= e(substr(hash_file('sha256',ROOT_PATH.'/public/assets/silver.css'),0,12)) ?>" />
         <script src="/assets/app.js" defer></script>
     </head>
     <body class="site-silver">
@@ -57,6 +57,15 @@ $canonical=\Mlt\Config::base().($path==='/'?'/':rtrim($path,'/'));
             </div>
         </header>
         <main id="main"><?= $content ?></main>
+        <section class="contact-band">
+            <div class="contact-band-inner shell">
+                <div>
+                    <h2>Sprechen wir über Ihre Maschine.</h2>
+                    <p>Ob Kauf, Verkauf oder Service: Wir sind persönlich für Sie da.</p>
+                </div>
+                <a class="button" href="/kontakt">Kontakt</a>
+            </div>
+        </section>
         <footer class="site-footer">
             <div class="footer-main shell">
                 <a class="brand footer-brand" href="/">

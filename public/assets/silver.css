@@ -11,6 +11,32 @@ html[data-design="silver"][data-theme] {
   --radius: 8px;
   color-scheme: light;
 }
+/* One public-page frame: keep navigation aligned between short and long pages. */
+html[data-design="silver"] {
+  scrollbar-gutter: stable;
+  background: var(--paper);
+}
+@supports not (scrollbar-gutter: stable) {
+  html[data-design="silver"] {
+    overflow-y: scroll;
+  }
+}
+.site-silver {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100svh;
+}
+.site-silver > main {
+  flex: 1 0 auto;
+  min-width: 0;
+  width: 100%;
+}
+.site-silver > .site-header,
+.site-silver > .contact-band,
+.site-silver > .site-footer {
+  flex-shrink: 0;
+}
 .site-silver {
   background: #c8ccce url("/assets/images/silver-material.webp") center
     top/1448px auto repeat;
@@ -348,6 +374,11 @@ html[data-design="silver"][data-theme] {
 }
 .site-silver .service-photo img {
   object-fit: cover;
+}
+.site-silver .service-copy {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  hyphens: auto;
 }
 .site-silver .service-copy h2 {
   font-size: clamp(31px, 3vw, 44px);

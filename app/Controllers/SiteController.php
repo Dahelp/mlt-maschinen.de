@@ -14,6 +14,10 @@ final class SiteController
             "title" => setting("home_title"),
             "description" => setting("home_description"),
             "machines" => Repository::featuredMachines((int) setting("home_product_limit", "3")),
+            "servicePage" => Database::one(
+                "SELECT p.*,m.alt AS image_alt,m.width AS image_width,m.height AS image_height FROM pages p LEFT JOIN media m ON m.id=p.image_id WHERE p.slug=? AND p.status='published'",
+                ["service"],
+            ),
             "video" =>
                 setting("show_home_video", "0") === "1"
                     ? Repository::video((int) setting("home_video_id"))
