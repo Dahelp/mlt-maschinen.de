@@ -21,7 +21,7 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y php8.3-cli php8.3-sqlite3 php8.3-gd php8.3-mbstring php8.3-zip
       - name: Check PHP syntax
-        run: find app views public -type f -name '*.php' -print0 | xargs -0 -n1 php -l
+        run: find app views public database -type f -name '*.php' -print0 | xargs -0 -n1 php -l
       - name: Logic and security checks
         run: php tests/run.php
       - name: Isolated HTTP workflows

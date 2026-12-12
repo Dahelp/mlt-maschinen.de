@@ -51,16 +51,18 @@
             <h1><?=e($machine['title'])?></h1>
             <p class="product-lead"><?=e($machine['excerpt'])?></p>
             <dl class="product-facts">
+                <?php if(trim($machine['manufacturer']) !== ''): ?>
                 <div>
                     <dt>Hersteller</dt>
                     <dd><?=e($machine['manufacturer'])?></dd>
                 </div>
+                <?php endif; ?>
                 <div>
                     <dt>Modell</dt>
                     <dd><?=e($machine['model'])?></dd>
                 </div>
                 <div>
-                    <dt>Zustand</dt>
+                    <dt>Zustand / Ausführung</dt>
                     <dd><?=e($machine['condition_text'])?></dd>
                 </div>
                 <?php if($machine['year']):?>

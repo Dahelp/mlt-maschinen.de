@@ -37,7 +37,7 @@ final class SiteController
         View::render("site/catalog", [
             "title" => "Gebrauchtmaschinen für Ihre Produktion",
             "description" =>
-                "Geprüfte Maschinen für die Milch-, Lebensmittel- und Verpackungsindustrie. Entdecken Sie das Sortiment von MLT in Dresden.",
+                "Maschinen und Anlagen für Industrie und Gewerbe. Entdecken Sie CNC-Schleiftechnik und das Sortiment von MLT in Dresden.",
             "machines" => Repository::machines(true, $query, $category),
             "query" => $query,
             "category" => $category,

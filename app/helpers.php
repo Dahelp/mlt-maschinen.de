@@ -63,7 +63,7 @@ function blocks(string $text): string
 function status_label(string $value): string
 {
     return [
-        "available" => "Verfügbar",
+        "available" => "Auf Anfrage",
         "reserved" => "Reserviert",
         "sold" => "Verkauft",
         "draft" => "Черновик",

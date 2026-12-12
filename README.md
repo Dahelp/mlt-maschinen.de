@@ -92,3 +92,26 @@ Remove-Variable newCredential, newSecret
 - Двухфакторная аутентификация, автоматические внешние копии и мониторинг не подключены. Для публичной админки это следующий этап укрепления доступа.
 
 Порядок подготовки к размещению описан в `docs/DEPLOYMENT.md`, принятые меры защиты — в `docs/SECURITY.md`.
+
+
+## Approved catalogue update (12 December 2026)
+
+The original installation seed remains a reproducible baseline. The reviewed
+catalogue change is stored separately in `seed/catalogue-2026-12-12.json` with
+manufacturer source URLs, specifications and image checksums. Apply it explicitly
+after deploying its source release:
+
+```sh
+php database/updates/catalogue-2026-12-12.php --apply
+```
+
+This CLI-only update takes the deployment lock, checks expected product versions
+and saves a private SQLite backup before its transaction. It archives the five
+marked products, retains Dixie Union SL 490, and publishes LSH 220 and LSH 722 with
+the supplied MLT images. Featured products become LSH 220, LSH 722 and Dixie.
+Existing inquiries, media and videos are retained. The update records revisions
+and a marker; repeated execution preserves subsequent CMS edits. It is not run
+automatically by schema migrations or ordinary deployments. On a version conflict,
+review the current CMS content before changing the approved payload. Restore a
+database backup only during maintenance, after preserving any newer inquiries and
+CMS changes. Runtime databases and private backups must never enter Git.

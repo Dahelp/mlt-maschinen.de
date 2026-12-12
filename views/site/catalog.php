@@ -9,7 +9,7 @@
         Für Ihre Produktion.
     </h1>
     <p>
-        Gebrauchte Maschinen für Milch, Lebensmittel und Verpackung. Persönlich beraten, mit transparenten
+        Maschinen und Anlagen für Industrie und Gewerbe. Persönlich beraten, mit transparenten
         technischen Angaben.
     </p>
 </section>

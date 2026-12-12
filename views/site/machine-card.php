@@ -1,6 +1,6 @@
 <article class="machine-card">
     <a class="machine-image" href="/maschinen/<?=e($machine['slug'])?>">
-        <img src="<?=media_url($machine['cover_id'])?>" alt="<?=e($machine['title'].' Lebensmittelmaschine')?>" width="700" height="600" loading="lazy" />
+        <img src="<?=media_url($machine['cover_id'])?>" alt="<?=e($machine['title'])?>" width="700" height="600" loading="lazy" />
     </a>
     <div class="machine-card-body">
         <div class="machine-meta">

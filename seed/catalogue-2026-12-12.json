@@ -1,0 +1,143 @@
+{
+    "approved_at": "2026-12-12",
+    "archive": [
+        "stephan-um-80e",
+        "hamba-2400",
+        "trepko-xpg-40",
+        "lieder-ta-51",
+        "garvens-vs-3"
+    ],
+    "retain": "dixie-union-sl-490",
+    "expected_versions": {
+        "stephan-um-80e": 3,
+        "hamba-2400": 3,
+        "dixie-union-sl-490": 3,
+        "trepko-xpg-40": 4,
+        "lieder-ta-51": 3,
+        "garvens-vs-3": 3
+    },
+    "settings": {
+        "home_title": "Maschinen und Anlagen für Industrie und Gewerbe",
+        "home_description": "MLT Maschinenhandel in Dresden. Maschinen für Industrie und Gewerbe, CNC-Schleiftechnik sowie Generalüberholung, Modernisierung und Fertigung von Präzisionsschleifmaschinen."
+    },
+    "machines": [
+        {
+            "slug": "lsh-220-cnc",
+            "title": "LSH 220",
+            "model": "LSH 220 / ЛШ220",
+            "reference": "LSH220",
+            "order": 10,
+            "excerpt": "CNC-Tiefschleifen von Nuten und Profilflächen. Mindestens vier simultan gesteuerte Achsen für anspruchsvolle Werkstücke.",
+            "description": "Die LSH 220 ist eine CNC-Tiefschleifmaschine zur maßhaltigen Bearbeitung von Nuten und profilierten Flächen. Sie eignet sich für harte und schwer zerspanbare Werkstoffe, beispielsweise für die Bearbeitung von Schaufelfüßen für Turbinenschaufeln.\n\nEin Rechtecktisch, eine horizontale Schleifspindel und die kontinuierliche Abrichtung des Schleifrads unterstützen die Profilbearbeitung. Die CNC steuert mindestens vier Achsen gleichzeitig.\n\nAusstattung, Lieferumfang und Lieferzeit stimmen wir für Ihre Anwendung ab.",
+            "seo_title": "LSH 220 CNC-Tiefschleifmaschine",
+            "specs": [
+                {
+                    "label": "Werkstück (L × B × H)",
+                    "value": "800 × 400 × 360 mm"
+                },
+                {
+                    "label": "Maximales Werkstückgewicht",
+                    "value": "500 kg"
+                },
+                {
+                    "label": "Tischverfahrweg",
+                    "value": "840 mm"
+                },
+                {
+                    "label": "Verfahrweg des Schleifkopfs",
+                    "value": "400 mm"
+                },
+                {
+                    "label": "Ständerverfahrweg",
+                    "value": "400 mm"
+                },
+                {
+                    "label": "Simultan gesteuerte Achsen",
+                    "value": "Mindestens 4"
+                },
+                {
+                    "label": "Schleifspindeldrehzahl",
+                    "value": "600–2.000 min⁻¹"
+                },
+                {
+                    "label": "Antriebsleistung des Schleifkopfs",
+                    "value": "30 kW"
+                },
+                {
+                    "label": "Abmessungen inkl. Nebenaggregate (L × B × H)",
+                    "value": "4.400 × 3.450 × 2.785 mm"
+                },
+                {
+                    "label": "Gewicht inkl. Nebenaggregate",
+                    "value": "6.700 kg"
+                }
+            ],
+            "source": "https://lssp.ru/katalog/shlifovalnye/shlifovalnye-stanki-s-chpu/stanok-ploskoshlifovalnyy-lsh220-s-chpu",
+            "source_checked_at": "2026-12-12",
+            "image": {
+                "filename": "dbfa42ec8d11f384c80281087ba0bfe6.webp",
+                "original_name": "lsh-220-cnc.webp",
+                "alt": "LSH 220 CNC-Schleifmaschine – MLT",
+                "width": 1280,
+                "height": 1280,
+                "bytes": 45572,
+                "sha256": "fea7e25d0049e183737dbd55d4c8feba3ef90a708281c2fc4a62554f730b07c0"
+            }
+        },
+        {
+            "slug": "lsh-722-cnc",
+            "title": "LSH 722",
+            "model": "LSH 722 / ЛШ722",
+            "reference": "LSH722",
+            "order": 20,
+            "excerpt": "Universelle CNC-Flachschleifmaschine für ebene und profilierte Flächen aus magnetischen und nichtmagnetischen Werkstoffen.",
+            "description": "Die LSH 722 bearbeitet ebene und profilierte Flächen mit dem Umfang und der Stirnseite der Schleifscheibe. Sie eignet sich für magnetische und nichtmagnetische Werkstoffe sowie für die Serienfertigung.\n\nServogesteuerte Quer- und Vertikalzustellungen, präzise Linearführungen und eine CNC-Steuerung unterstützen die Bearbeitung. Die Maschine kann manuell, halbautomatisch oder automatisch betrieben werden und besitzt einen modularen Aufbau.\n\nWir besprechen Ihre Werkstücke und klären die passende Ausstattung, den Lieferumfang und die Lieferzeit persönlich mit Ihnen.",
+            "seo_title": "LSH 722 CNC-Flachschleifmaschine",
+            "specs": [
+                {
+                    "label": "Werkstück (L × B × H)",
+                    "value": "1.250 × 320 × 400 mm"
+                },
+                {
+                    "label": "Werkstück auf Magnetspannplatte (L × B × H)",
+                    "value": "1.250 × 320 × 280 mm"
+                },
+                {
+                    "label": "Tischfläche (B × L)",
+                    "value": "400 × 1.250 mm"
+                },
+                {
+                    "label": "Längsverfahrweg des Tischs",
+                    "value": "1.470 mm"
+                },
+                {
+                    "label": "Tischgeschwindigkeit",
+                    "value": "2–35 m/min"
+                },
+                {
+                    "label": "Eilgang des Schleifkopfs, vertikal",
+                    "value": "200 mm/min"
+                },
+                {
+                    "label": "Abmessungen inkl. Nebenaggregate (L × B × H)",
+                    "value": "5.940 × 2.630 × 2.665 mm"
+                },
+                {
+                    "label": "Maschinengewicht",
+                    "value": "8.500 kg"
+                }
+            ],
+            "source": "https://lssp.ru/katalog/shlifovalnye/shlifovalnye-stanki-s-chpu/universalnyy-ploskoshlifovalnyy-stanok-s-chpu-lsh722",
+            "source_checked_at": "2026-12-12",
+            "image": {
+                "filename": "3d7783b0c255dc62ae61dc50bc87cfbf.webp",
+                "original_name": "lsh-722-cnc.webp",
+                "alt": "LSH 722 CNC-Schleifmaschine – MLT",
+                "width": 1280,
+                "height": 1279,
+                "bytes": 28308,
+                "sha256": "fd442de7fd5b6b8ceae14150fafa2624e54a1adf26cf417bace8b85f2c9ae64a"
+            }
+        }
+    ]
+}
